@@ -23,6 +23,12 @@
     </header>
     <main id="main" class="app-wrap">
       <div id="notice" role="status" aria-live="polite"></div>
+      <div id="pending-saves" role="status" aria-live="polite"></div>
+      <div id="save-recovery" hidden>
+        <p id="save-recovery-message">A previous save still needs checking.</p>
+        <button type="button" class="secondary" id="check-saved">Check what saved</button>
+        <button type="button" class="secondary" id="reviewed-saves" hidden>I've checked the latest entries</button>
+      </div>
       <div id="startup" class="startup-status" role="status" aria-live="polite">
         <span id="startup-message">Opening your family space…</span>
         <button id="startup-retry" class="secondary" type="button" hidden>Retry</button>
@@ -85,6 +91,7 @@
           <div class="balance-card bank-hero">
             <div><span class="eyebrow">YOUR MINUTES</span>
               <strong id="balance">0</strong><span class="bank-unit">minutes</span>
+              <p id="child-pending-minutes" class="hint" role="status"></p>
               <p id="available" class="hint"></p>
             </div>
           </div>
@@ -157,8 +164,8 @@
     <footer class="wrap">
       <a href="https://thefish.ca/">Back to thefish.ca</a
       ><span>For our family</span>
-      <small class="build-identity" data-version="0.3.0" data-build="4c7d98dc7df5b1f0903b1755acded980e52bf9c6">thefish · v0.3.0 · build 4c7d98d</small>
+      <small class="build-identity" data-version="0.3.0" data-build="154d9829a30c39750f8c286b5787022b2ecb16e2">thefish · v0.3.0 · build 154d982</small>
     </footer>
-    <script type="module" src="app.js?v=26fba95e62f6c6f3"></script>
+    <script type="module" src="app.js?v=adeceea8100885a1"></script>
   </body>
 </html>
