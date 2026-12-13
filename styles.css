@@ -1305,3 +1305,97 @@ summary {
   /* Catch-up answers stay side by side even on the smallest supported phones. */
   .chore-backlog-actions .job-answer-actions > button { width:auto; }
 }
+
+dialog.family-hub {
+  --hub-text: #152e47;
+  --hub-muted: #425e77;
+  --hub-surface: #f8fbff;
+  --hub-edge: #ceddeb;
+  inline-size: min(70rem, calc(100% - 1.5rem));
+  max-block-size: calc(100% - 1.5rem);
+  padding: clamp(1rem, 4vw, 3rem);
+  color: var(--hub-text);
+  background: var(--hub-surface);
+  border: 1px solid var(--hub-edge);
+  border-radius: 1.25rem;
+  box-shadow: 0 1rem 3rem #152e4733;
+}
+dialog.family-hub[data-period="night"] {
+  --hub-text: #f1f6ff;
+  --hub-muted: #afc5de;
+  --hub-surface: #172b44;
+  --hub-edge: #516982;
+}
+.family-hub::backdrop {
+  background: #101d30a8;
+}
+.family-hub-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+.family-hub h2,
+.family-hub p {
+  margin: 0;
+  color: inherit;
+}
+.app-body .family-hub .secondary {
+  min-block-size: 44px;
+  color: var(--hub-text);
+  border: 1px solid var(--hub-edge);
+  background: transparent;
+}
+.family-hub .secondary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.family-hub-clock {
+  margin-block: clamp(2rem, 9vh, 6rem);
+  text-align: center;
+  color: var(--hub-muted);
+}
+.family-hub-clock time {
+  display: block;
+  color: var(--hub-text);
+  font-size: clamp(2.4rem, 8vw, 8rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1.1;
+  margin-block: .3em .18em;
+}
+.family-hub-conditions {
+  display: grid;
+  justify-items: center;
+  gap: 0.65rem;
+  text-align: center;
+}
+
+.family-hub-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hub-edge);
+}
+
+.family-hub-display-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.family-hub-display:fullscreen {
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  padding: clamp(1rem, 4vw, 3rem);
+  color: var(--hub-text);
+  background: var(--hub-surface);
+}
+.family-hub-display:fullscreen .family-hub-clock {
+  margin-block: auto;
+  padding-block: clamp(1.25rem, 5vh, 3.5rem);
+}

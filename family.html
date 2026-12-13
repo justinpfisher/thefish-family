@@ -11,7 +11,7 @@
     <meta name="apple-mobile-web-app-title" content="thefish.ca" />
     <meta name="robots" content="noindex" />
     <title>Family space · thefish.ca</title>
-    <link rel="stylesheet" href="styles.css?v=6b83ad30ccf14670" />
+    <link rel="stylesheet" href="styles.css?v=55f21b9c561aab3d" />
     <link rel="manifest" href="manifest.json" />
     <link rel="apple-touch-icon" href="assets/icon-180.png" />
     <link rel="icon" href="assets/brand-favicon.svg" type="image/svg+xml" />
@@ -70,6 +70,7 @@
           <div><h1 id="bank-title">Screen Time Bank</h1></div>
           <details class="header-more">
             <summary>More</summary>
+            <button id="open-family-hub" class="secondary" type="button" aria-haspopup="dialog">Family Hub</button>
             <button id="refresh" class="secondary" type="button">Refresh</button>
           </details>
         </div>
@@ -79,7 +80,7 @@
           <button type="button" class="parent-tab" id="feedback-tab" data-parent-view="feedback" aria-label="Reports and ideas" aria-pressed="false">Reports</button>
         </nav>
         <div id="parent-dashboard" hidden></div>
-        <section id="parent-goals" class="panel" hidden></section>
+        <section id="parent-goals" class="panel" aria-label="Goals and activities" hidden></section>
         <section id="parent-insights" class="parent-insights" aria-label="Parent insights" hidden></section>
         <section id="parent-feedback" class="panel feedback-view" hidden></section>
         <div id="child-view">
@@ -121,7 +122,7 @@
             </label>
             <div id="child-past-jobs" aria-live="polite"></div>
           </details>
-          <section id="my-goals" class="panel"></section>
+          <section id="my-goals" class="panel" aria-label="Goals and activities"></section>
           <section id="feedback-child" class="panel feedback-view" hidden></section>
           <section class="panel screen-use-panel" id="screen-use-panel">
             <h2>Record screen time</h2>
@@ -161,11 +162,37 @@
         </details>
       </section>
     </main>
+    <dialog class="family-hub" id="family-hub" aria-labelledby="family-hub-title">
+      <div id="family-hub-display" class="family-hub-display">
+        <header class="family-hub-heading">
+          <h2 id="family-hub-title">Family Hub</h2>
+          <div class="family-hub-display-actions">
+            <button class="secondary" id="family-hub-fullscreen" type="button" hidden>Full screen</button>
+            <button class="secondary" id="family-hub-close" type="button" autofocus>Back to family space</button>
+          </div>
+        </header>
+        <p id="family-hub-display-status" role="status" hidden>Couldn't change full screen.</p>
+        <div class="family-hub-clock">
+          <p>Toronto</p>
+          <time id="family-hub-clock"></time>
+          <p id="family-hub-date"></p>
+        </div>
+        <div class="family-hub-conditions">
+          <button class="secondary" id="family-hub-weather-toggle" type="button">Show Toronto weather</button>
+          <p id="family-hub-weather" role="status"></p>
+        </div>
+        <nav class="family-hub-shortcuts" aria-label="Family shortcuts">
+          <button class="secondary" type="button" data-hub-destination="goals">Goals and activities</button>
+          <button class="secondary" type="button" data-hub-destination="jobs">Today's jobs</button>
+          <button class="secondary" type="button" data-hub-destination="bank">Screen Time Bank</button>
+        </nav>
+      </div>
+    </dialog>
     <footer class="wrap">
       <a href="https://thefish.ca/">Back to thefish.ca</a
       ><span>For our family</span>
-      <small class="build-identity" data-version="0.3.0" data-build="154d9829a30c39750f8c286b5787022b2ecb16e2">thefish · v0.3.0 · build 154d982</small>
+      <small class="build-identity" data-version="0.3.0" data-build="f66baabfd0b8570bb954b29cc6da7f9f22a40866">thefish · v0.3.0 · build f66baab</small>
     </footer>
-    <script type="module" src="app.js?v=adeceea8100885a1"></script>
+    <script type="module" src="app.js?v=30994a1144f2a0b6"></script>
   </body>
 </html>
