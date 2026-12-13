@@ -43,7 +43,8 @@ summary {
 button {
   cursor: pointer;
 }
-button:disabled {
+button:disabled,
+#family-hub-routine-actions button[aria-disabled="true"] {
   opacity: 0.55;
   cursor: wait;
 }
@@ -1320,7 +1321,8 @@ dialog.family-hub {
   border-radius: 1.25rem;
   box-shadow: 0 1rem 3rem #152e4733;
 }
-dialog.family-hub[data-period="night"] {
+dialog.family-hub[data-period="night"],
+dialog.family-hub[data-resting] {
   --hub-text: #f1f6ff;
   --hub-muted: #afc5de;
   --hub-surface: #172b44;
@@ -1328,6 +1330,9 @@ dialog.family-hub[data-period="night"] {
 }
 .family-hub::backdrop {
   background: #101d30a8;
+}
+.family-hub[data-resting]::backdrop {
+  background: #101d30;
 }
 .family-hub-heading {
   display: flex;
@@ -1370,6 +1375,37 @@ dialog.family-hub[data-period="night"] {
   justify-items: center;
   gap: 0.65rem;
   text-align: center;
+}
+
+.family-hub-routine {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+.family-hub-routine h3 {
+  margin: 0 0 0.65rem;
+}
+#family-hub-routine-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+#family-hub-routine-status:not(:empty) {
+  margin-top: 0.65rem;
+}
+
+.family-hub .family-hub-bank {
+  margin-block-start: 1rem;
+  text-align: center;
+}
+
+.family-hub-goal {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.family-hub-goal button,
+#family-hub-goal-detail {
+  margin-block-start: 0.65rem;
 }
 
 .family-hub-shortcuts {

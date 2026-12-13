@@ -11,7 +11,7 @@
     <meta name="apple-mobile-web-app-title" content="thefish.ca" />
     <meta name="robots" content="noindex" />
     <title>Family space · thefish.ca</title>
-    <link rel="stylesheet" href="styles.css?v=55f21b9c561aab3d" />
+    <link rel="stylesheet" href="styles.css?v=a1b6e9d85a3d2f7d" />
     <link rel="manifest" href="manifest.json" />
     <link rel="apple-touch-icon" href="assets/icon-180.png" />
     <link rel="icon" href="assets/brand-favicon.svg" type="image/svg+xml" />
@@ -168,31 +168,49 @@
           <h2 id="family-hub-title">Family Hub</h2>
           <div class="family-hub-display-actions">
             <button class="secondary" id="family-hub-fullscreen" type="button" hidden>Full screen</button>
+            <button class="secondary" id="family-hub-keep-awake" type="button" aria-pressed="false" hidden>Keep screen awake</button>
+            <button class="secondary" id="family-hub-rest" type="button" aria-controls="family-hub-content" aria-expanded="true" hidden>Rest display</button>
             <button class="secondary" id="family-hub-close" type="button" autofocus>Back to family space</button>
           </div>
         </header>
         <p id="family-hub-display-status" role="status" hidden>Couldn't change full screen.</p>
+        <p id="family-hub-wake-status" role="status"></p>
         <div class="family-hub-clock">
           <p>Toronto</p>
           <time id="family-hub-clock"></time>
           <p id="family-hub-date"></p>
         </div>
-        <div class="family-hub-conditions">
-          <button class="secondary" id="family-hub-weather-toggle" type="button">Show Toronto weather</button>
-          <p id="family-hub-weather" role="status"></p>
+        <div id="family-hub-content">
+          <div class="family-hub-conditions">
+            <button class="secondary" id="family-hub-weather-toggle" type="button">Show Toronto weather</button>
+            <p id="family-hub-weather" role="status"></p>
+          </div>
+          <p class="family-hub-bank" id="family-hub-bank" aria-live="polite" hidden></p>
+          <div class="family-hub-goal">
+            <button class="secondary" id="family-hub-goal-toggle" type="button" aria-expanded="false" aria-controls="family-hub-goal-detail" hidden>Show my goal</button>
+            <div id="family-hub-goal-detail" aria-label="My goal" role="group" hidden>
+              <strong></strong>
+              <p hidden></p>
+            </div>
+          </div>
+          <section class="family-hub-routine" id="family-hub-routine" aria-labelledby="family-hub-routine-title" hidden>
+            <h3 id="family-hub-routine-title">Report today's jobs</h3>
+            <div id="family-hub-routine-actions"></div>
+            <p id="family-hub-routine-status" role="status"></p>
+          </section>
+          <nav class="family-hub-shortcuts" aria-label="Family shortcuts">
+            <button class="secondary" type="button" data-hub-destination="goals">Goals and activities</button>
+            <button class="secondary" type="button" data-hub-destination="jobs">Today's jobs</button>
+            <button class="secondary" type="button" data-hub-destination="bank">Screen Time Bank</button>
+          </nav>
         </div>
-        <nav class="family-hub-shortcuts" aria-label="Family shortcuts">
-          <button class="secondary" type="button" data-hub-destination="goals">Goals and activities</button>
-          <button class="secondary" type="button" data-hub-destination="jobs">Today's jobs</button>
-          <button class="secondary" type="button" data-hub-destination="bank">Screen Time Bank</button>
-        </nav>
       </div>
     </dialog>
     <footer class="wrap">
       <a href="https://thefish.ca/">Back to thefish.ca</a
       ><span>For our family</span>
-      <small class="build-identity" data-version="0.3.0" data-build="f66baabfd0b8570bb954b29cc6da7f9f22a40866">thefish · v0.3.0 · build f66baab</small>
+      <small class="build-identity" data-version="0.3.0" data-build="6505aa4d6dd213cad3f50fd4b7164b37e9f1e413">thefish · v0.3.0 · build 6505aa4</small>
     </footer>
-    <script type="module" src="app.js?v=30994a1144f2a0b6"></script>
+    <script type="module" src="app.js?v=b9ca2bfbc62d2302"></script>
   </body>
 </html>
