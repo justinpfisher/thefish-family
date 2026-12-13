@@ -1328,11 +1328,20 @@ dialog.family-hub[data-resting] {
   --hub-surface: #172b44;
   --hub-edge: #516982;
 }
+dialog.family-hub[data-dimmed] {
+  --hub-text: #bac7d9;
+  --hub-muted: #95a9c4;
+  --hub-surface: #091020;
+  --hub-edge: #63788f;
+}
 .family-hub::backdrop {
   background: #101d30a8;
 }
 .family-hub[data-resting]::backdrop {
   background: #101d30;
+}
+.family-hub[data-dimmed]::backdrop {
+  background: #050a13;
 }
 .family-hub-heading {
   display: flex;
