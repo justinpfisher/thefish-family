@@ -1386,6 +1386,26 @@ dialog.family-hub[data-dimmed] {
   text-align: center;
 }
 
+#family-hub-weather-forecast {
+  inline-size: min(100%, 42rem);
+}
+#family-hub-weather-forecast ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 0.65rem;
+  margin: 0.65rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+#family-hub-weather-forecast li {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.65rem;
+  border: 1px solid var(--hub-edge);
+  border-radius: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
 .family-hub-routine {
   margin-top: 1.25rem;
   text-align: center;
