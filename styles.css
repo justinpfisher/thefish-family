@@ -1406,6 +1406,19 @@ dialog.family-hub[data-dimmed] {
   overflow-wrap: anywhere;
 }
 
+#family-hub-ttc {
+  margin-block-start: 1.25rem;
+}
+#family-hub-ttc[hidden] {
+  display: none;
+}
+#family-hub-ttc h3 {
+  margin: 0;
+}
+#family-hub-ttc a {
+  color: inherit;
+}
+
 .family-hub-routine {
   margin-top: 1.25rem;
   text-align: center;
