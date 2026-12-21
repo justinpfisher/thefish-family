@@ -1406,17 +1406,38 @@ dialog.family-hub[data-dimmed] {
   overflow-wrap: anywhere;
 }
 
-#family-hub-ttc {
+#family-hub-ttc,
+#family-hub-device-ttc {
   margin-block-start: 1.25rem;
 }
-#family-hub-ttc[hidden] {
+#family-hub-ttc[hidden],
+#family-hub-device-ttc[hidden] {
   display: none;
 }
-#family-hub-ttc h3 {
+#family-hub-ttc h3,
+#family-hub-device-ttc h3 {
   margin: 0;
 }
-#family-hub-ttc a {
+#family-hub-ttc a,
+#family-hub-device-ttc a {
   color: inherit;
+}
+
+#family-hub-device-ttc-settings summary {
+  padding-block: 0.7rem;
+  cursor: pointer;
+  min-block-size: 44px;
+}
+
+#family-hub-device-ttc-settings input {
+  display: block;
+  margin-block: 0.4rem 0.7rem;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+}
+
+#family-hub-device-ttc-message:empty {
+  margin: 0;
 }
 
 .family-hub-routine {
