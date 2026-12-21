@@ -11,7 +11,7 @@
     <meta name="apple-mobile-web-app-title" content="thefish.ca" />
     <meta name="robots" content="noindex" />
     <title>Family space · thefish.ca</title>
-    <link rel="stylesheet" href="styles.css?v=6128542e3521f816" />
+    <link rel="stylesheet" href="styles.css?v=847b29d62bc4da76" />
     <link rel="manifest" href="manifest.json" />
     <link rel="apple-touch-icon" href="assets/icon-180.png" />
     <link rel="icon" href="assets/brand-favicon.svg" type="image/svg+xml" />
@@ -185,27 +185,6 @@
             <button class="secondary" id="family-hub-weather-toggle" type="button">Show Toronto weather</button>
             <p id="family-hub-weather" role="status"></p>
           </div>
-          <section class="family-hub-conditions" id="family-hub-ttc" aria-labelledby="family-hub-ttc-title" hidden>
-            <h3 id="family-hub-ttc-title">TTC 510 · Spadina Station</h3>
-            <p id="family-hub-ttc-status" role="status"></p>
-            <p>Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" referrerpolicy="no-referrer">Open Government Licence – Toronto</a>.</p>
-          </section>
-          <section class="family-hub-conditions" id="family-hub-device-ttc" aria-label="TTC departures" hidden>
-            <div id="family-hub-device-ttc-departure" hidden>
-              <h3 id="family-hub-device-ttc-title"></h3>
-              <p id="family-hub-device-ttc-status" role="status"></p>
-              <p><a id="family-hub-device-ttc-source" target="_blank" rel="noopener noreferrer">Open TTC stop timetable</a></p>
-              <p>Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" referrerpolicy="no-referrer">Open Government Licence – Toronto</a>.</p>
-            </div>
-            <details id="family-hub-device-ttc-settings">
-              <summary>TTC departures on this device</summary>
-              <p>Choose a timetable file. It stays in this browser.</p>
-              <label for="family-hub-device-ttc-file">TTC timetable file</label>
-              <input id="family-hub-device-ttc-file" type="file" accept=".json,application/json">
-              <button class="secondary" id="family-hub-device-ttc-remove" type="button" hidden>Remove timetable</button>
-              <p id="family-hub-device-ttc-message" role="status"></p>
-            </details>
-          </section>
           <p class="family-hub-bank" id="family-hub-bank" aria-live="polite" hidden></p>
           <div class="family-hub-goal">
             <button class="secondary" id="family-hub-goal-toggle" type="button" aria-expanded="false" aria-controls="family-hub-goal-detail" hidden>Show my goal</button>
@@ -223,6 +202,7 @@
             <button class="secondary" type="button" data-hub-destination="goals">Goals and activities</button>
             <button class="secondary" type="button" data-hub-destination="jobs">Today's jobs</button>
             <button class="secondary" type="button" data-hub-destination="bank">Screen Time Bank</button>
+            <a class="secondary" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Open Google Maps</a>
           </nav>
         </div>
       </div>
@@ -230,8 +210,8 @@
     <footer class="wrap">
       <a href="https://thefish.ca/">Back to thefish.ca</a
       ><span>For our family</span>
-      <small class="build-identity" data-version="0.3.0" data-build="391c802eefdc9c035b1a0e7127c93dc059474719">thefish · v0.3.0 · build 391c802</small>
+      <small class="build-identity" data-version="0.3.0" data-build="19b86dd51d71255896a34fdecdf1bf5e6cb8f2d2">thefish · v0.3.0 · build 19b86dd</small>
     </footer>
-    <script type="module" src="app.js?v=9c176705e98b1d87"></script>
+    <script type="module" src="app.js?v=24f51f4636752887"></script>
   </body>
 </html>
